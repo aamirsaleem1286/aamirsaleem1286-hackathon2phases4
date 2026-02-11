@@ -1,0 +1,16 @@
+fastapi
+sqlmodel
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+asyncpg
+openai
+google-generativeai
+anthropic
+mcp
+sse-starlette
+httpx
